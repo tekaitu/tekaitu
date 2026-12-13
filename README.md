@@ -1,59 +1,56 @@
 <div align="center">
 
-<img src="assets/hero.png" width="100%" alt="blue artwork: a boy upside down under water, wearing headphones" />
+<img src="assets/hero.png" width="100%" alt="tek — maple client" />
 
-<br />
+<br /><br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=27&pause=1100&color=55E6FF&center=true&vCenter=true&width=760&lines=hi%2C+i%27m+tek;building+maple+client+c%2B%2B+%C2%B7+rust;mapleclient.net" alt="typing" />
-
-<p>
-  <a href="https://mapleclient.net"><img src="https://img.shields.io/badge/mapleclient.net-1B4BFF?style=for-the-badge&logo=googlechrome&logoColor=F2FAFF&labelColor=040916" alt="mapleclient.net" /></a>
-  <a href="https://github.com/tekaitu"><img src="https://img.shields.io/badge/GitHub-tekaitu-0B1220?style=for-the-badge&logo=github&logoColor=55E6FF&labelColor=040916" alt="GitHub" /></a>
-  <a href="https://discord.gg/tek3"><img src="https://img.shields.io/badge/Discord-tek3-0B1220?style=for-the-badge&logo=discord&logoColor=55E6FF&labelColor=040916" alt="Discord" /></a>
-  <a href="https://instagram.com/i0lkx"><img src="https://img.shields.io/badge/Instagram-i0lkx-0B1220?style=for-the-badge&logo=instagram&logoColor=55E6FF&labelColor=040916" alt="Instagram" /></a>
-</p>
-
-<img src="assets/eyes.png" width="100%" alt="close up of blue eyes behind pale hair" />
+<a href="https://mapleclient.net"><img src="https://img.shields.io/badge/mapleclient.net-1B4BFF?style=for-the-badge&logo=googlechrome&logoColor=F2FAFF&labelColor=040916" alt="mapleclient.net" /></a>
+<a href="https://github.com/tekaitu"><img src="https://img.shields.io/badge/GitHub-tekaitu-0B1220?style=for-the-badge&logo=github&logoColor=55E6FF&labelColor=040916" alt="GitHub" /></a>
+<a href="https://discord.gg/tek3"><img src="https://img.shields.io/badge/Discord-tek3-0B1220?style=for-the-badge&logo=discord&logoColor=55E6FF&labelColor=040916" alt="Discord" /></a>
+<a href="https://instagram.com/i0lkx"><img src="https://img.shields.io/badge/Instagram-i0lkx-0B1220?style=for-the-badge&logo=instagram&logoColor=55E6FF&labelColor=040916" alt="Instagram" /></a>
 
 </div>
 
+<img src="assets/eyes.png" width="100%" alt="" />
+
+## About
+
+I am **tek**. I build **Maple Client** and I run its website, [mapleclient.net](https://mapleclient.net).
+
+Most of my work is in **C++** and **Rust**. The rest goes into Java, small web tools, and art in a deep blue palette.
+
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="62%" valign="top">
 
-### ✦ about
-
-i am **tek**. i build **maple client** and i work on the site you can visit at [mapleclient.net](https://mapleclient.net).
-
-most of my time goes into **c++** and **rust**. the rest goes into java, small web tools, and art in a deep blue palette.
-
-```txt
-now    .  maple client
-site   .  mapleclient.net
-core   .  c++  rust
-also   .  java  js  .net
-```
+**Now** — Maple Client
+<br />
+**Site** — [mapleclient.net](https://mapleclient.net)
+<br />
+**Core** — C++, Rust
+<br />
+**Also** — Java, JavaScript, .NET
+<br />
+**Tools** — Azure, Cloudflare, After Effects
 
 </td>
-<td width="42%" valign="top">
+<td width="38%" valign="top">
 
-<img src="assets/portrait.png" width="100%" alt="portrait in black and bright blue" />
+<img src="assets/pfp.png" width="100%" alt="portrait in blue ink" />
 
 </td>
 </tr>
 </table>
 
-### ✦ maple client
+## Maple Client
 
-my main project. i write the client in **c++** and **rust**, and i keep the site online.
+Maple Client is my main project. The client core is written in C++ and Rust, and the website is live at [mapleclient.net](https://mapleclient.net).
 
-<div align="center">
+<img src="assets/band.png" width="100%" alt="blue artwork" />
 
-<a href="https://mapleclient.net"><img src="https://img.shields.io/badge/visit%20mapleclient.net-55E6FF?style=for-the-badge&logoColor=040916&labelColor=040916&color=55E6FF" alt="visit mapleclient.net" /></a>
+## Languages
 
-</div>
-
-### ✦ most used languages
+These are the languages I use most, taken from my public repositories.
 
 <div align="center">
 
@@ -70,7 +67,7 @@ my main project. i write the client in **c++** and **rust**, and i keep the site
 
 </div>
 
-### ✦ numbers
+## Activity
 
 <div align="center">
 
@@ -88,7 +85,5 @@ my main project. i write the client in **c++** and **rust**, and i keep the site
 <br /><br />
 
 <img src="https://komarev.com/ghpvc/?username=tekaitu&style=for-the-badge&color=1B4BFF&label=VISITORS" alt="visitors" />
-
-<sub>see you in the blue ✦</sub>
 
 </div>
