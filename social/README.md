@@ -1,6 +1,6 @@
 # Social media art kit
 
-Blue-on-navy set made from your art. Every file says `TEKAITU` and `@tekaitu`.
+Blue-on-navy set made from your art. Every file says `TEK` and `@tekaitu`.
 
 | File | Size | Use it for |
 | --- | --- | --- |
